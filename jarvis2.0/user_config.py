@@ -1,0 +1,2 @@
+gmail_passward = "Hardik@123"
+openai_key = "sk-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
